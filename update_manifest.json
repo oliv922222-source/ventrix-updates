@@ -1,9 +1,9 @@
 {
-  "version": "2.6.1",
+  "version": "2.6.2",
   "release_date": "2026-12-22",
   "changelog": [
-    "VENTRIX obsidian-stil og officielt logo på mobil/tablet parringssiden (fjernet blåt N-tema)"
+    "Fix Knap-afrunding (hjørner) synkronisering til web-surface og mobil/tablet"
   ],
-  "download_url": "https://raw.githubusercontent.com/oliv922222-source/ventrix-updates/main/updates/VENTRIX_Update_v2.6.1.zip",
-  "package_file": "updates/VENTRIX_Update_v2.6.1.zip"
+  "download_url": "https://raw.githubusercontent.com/oliv922222-source/ventrix-updates/main/updates/VENTRIX_Update_v2.6.2.zip",
+  "package_file": "updates/VENTRIX_Update_v2.6.2.zip"
 }
